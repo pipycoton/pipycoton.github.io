@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小鲜肉被猛打桩_美食烹饪短视频_家居治愈内容平台</title>
+<meta name="description" content="小鲜肉被猛打桩官方网站，专注美食烹饪与家居治愈内容的视频品牌，汇聚原创创作者，深耕品质内容生态，持续运营的值得信赖平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Cpath d='M20 44 L32 18 L44 44 Z' fill='%23fed7aa'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23fff7ed'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fdf7f0;
+  --paper:#fffdf9;
+  --ink:#2b1d12;
+  --ink-soft:#6b4f3a;
+  --amber:#c2410c;
+  --amber-2:#ea7a2c;
+  --amber-3:#fde3cf;
+  --cream:#f6e8d8;
+  --line:#e8d5c0;
+  --shadow:0 10px 30px rgba(120,63,20,.10);
+  --radius:16px;
+  --head-h:0px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+section{scroll-margin-top:150px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:13px;letter-spacing:.12em;color:var(--amber);
+  font-weight:700;text-transform:uppercase;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--amber);border-radius:2px;}
+/* ===== 吸顶区 ===== */
+.sticky-top{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,#9a3412,#c2410c 55%,#ea7a2c);
+  color:#fff8f1;font-size:13.5px;
+}
+.notice .wrap{display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 0;flex-wrap:wrap}
+.notice .tag{
+  background:#fff2e4;color:#9a3412;border-radius:20px;
+  font-size:11px;font-weight:800;padding:2px 10px;letter-spacing:.05em;flex:none;
+}
+.notice b{font-weight:700}
+.notice .n-item{opacity:.95}
+.notice .n-item+.n-item::before{content:"·";margin:0 8px;opacity:.6}
+header.site-head{
+  background:rgba(253,247,240,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:.02em;white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--amber),var(--amber-2));
+  display:grid;place-items:center;color:#fff7ed;font-size:16px;
+}
+.logo small{display:block;font-size:10px;font-weight:600;color:var(--ink-soft);letter-spacing:.18em}
+nav.main-nav{margin-left:auto;display:flex;gap:6px;align-items:center}
+nav.main-nav a{
+  padding:8px 13px;border-radius:10px;font-size:14.5px;font-weight:600;color:var(--ink-soft);
+  transition:.2s;
+}
+nav.main-nav a:hover{background:var(--cream);color:var(--amber)}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:4px 6px 4px 14px;gap:6px}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:14px;width:130px;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--amber);color:#fff;border-radius:16px;padding:5px 13px;font-size:13px;font-weight:700;
+}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;font-size:18px;line-height:1}
+/* ===== HERO ===== */
+.hero{padding:52px 0 64px;position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;right:-160px;top:-120px;width:440px;height:440px;border-radius:50%;
+  background:radial-gradient(circle,rgba(234,122,44,.18),transparent 68%);z-index:0;
+}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(30px,4.2vw,52px);font-weight:900;letter-spacing:-.01em;margin:16px 0 18px;
+}
+.hero h1 em{font-style:normal;color:var(--amber);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:10px;background:var(--amber-3);z-index:-1;border-radius:4px;
+}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);max-width:34em;margin:0 0 18px}
+.hero-intro{font-size:15px;color:var(--ink-soft);border-left:3px solid var(--amber-2);padding-left:16px;margin:0 0 26px;background:linear-gradient(90deg,var(--cream),transparent);border-radius:0 10px 10px 0;padding-top:10px;padding-bottom:10px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:11px 22px;
+  font-size:15px;font-weight:700;border:1px solid transparent;transition:.2s;
+}
+.btn.primary{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(194,65,12,.25)}
+.btn.primary:hover{background:#a8370a;transform:translateY(-2px)}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--amber);color:var(--amber)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.stat b{display:block;font-size:26px;font-weight:900;color:var(--amber);letter-spacing:-.02em}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual svg{width:100%;height:auto;display:block}
+.hero-visual .badge{
+  position:absolute;left:-14px;bottom:26px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:10px 16px;font-size:13px;font-weight:700;box-shadow:var(--shadow);color:var(--ink)
+}
+.hero-visual .badge b{color:var(--amber)}
+.hero-visual .badge2{
+  position:absolute;right:-10px;top:-14px;background:var(--ink);color:#fff;border-radius:50px;
+  padding:7px 15px;font-size:12px;font-weight:700;letter-spacing:.06em;box-shadow:var(--shadow);
+}
+/* ===== 通用 section ===== */
+.sec{padding:66px 0}
+.sec.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:34px;max-width:820px}
+.sec-head h2{font-size:clamp(24px,3vw,34px);font-weight:900;margin:12px 0 12px;letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:15.5px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+/* ===== 焦点 + 视频列表 ===== */
+.focus-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:start}
+.focus-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.focus-card .cover{aspect-ratio:16/9;overflow:hidden;background:var(--cream)}
+.focus-card .cover svg{width:100%;height:100%;object-fit:cover}
+.focus-card .body{padding:22px}
+.focus-card h3{font-size:21px;font-weight:900;margin-bottom:10px}
+.focus-card p{margin:0 0 14px;color:var(--ink-soft);font-size:14.5px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{font-size:12px;font-weight:700;background:var(--amber-3);color:#9a3412;border-radius:20px;padding:3px 11px}
+.chip.plain{background:var(--cream);color:var(--ink-soft)}
+.meta{display:flex;align-items:center;gap:14px;font-size:12.5px;color:var(--ink-soft);flex-wrap:wrap}
+.actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:6px 13px;font-size:13px;font-weight:700;color:var(--ink-soft);transition:.18s;
+}
+.act:hover{border-color:var(--amber);color:var(--amber)}
+.act.on{background:var(--amber);color:#fff;border-color:var(--amber)}
+.vlist{display:flex;flex-direction:column;gap:14px}
+.vitem{
+  display:grid;grid-template-columns:52px 1fr;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:16px 18px;transition:.2s;
+}
+.vitem:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--amber-2)}
+.vitem .idx{
+  font-size:20px;font-weight:900;color:var(--amber);opacity:.55;font-variant-numeric:tabular-nums;line-height:1.2;
+}
+.vitem h3{font-size:16px;font-weight:800;margin-bottom:6px}
+.vitem p{margin:0 0 10px;font-size:13.5px;color:var(--ink-soft)}
+.vitem .meta{margin-bottom:2px}
+/* ===== 关于 / 解析 ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:44px;align-items:start}
+.about-aside{
+  background:linear-gradient(160deg,#fff,#fdf1e4);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);
+}
+.about-aside h3{font-size:19px;font-weight:900;margin-bottom:10px}
+.about-aside p{color:var(--ink-soft);font-size:14.5px;margin:0 0 14px}
+.tags-cloud{display:flex;flex-wrap:wrap;gap:8px}
+.tags-cloud span{background:var(--cream);border-radius:8px;padding:5px 11px;font-size:12.5px;color:var(--ink-soft);font-weight:600}
+.about-text h2{font-size:clamp(24px,3vw,32px);font-weight:900;margin:10px 0 14px}
+.about-text h3{font-size:18px;font-weight:800;margin:26px 0 10px;color:#8a3a0f}
+.about-text p{color:var(--ink-soft);font-size:15px;margin:0 0 12px}
+.inline-data{display:flex;gap:24px;flex-wrap:wrap;margin:18px 0 4px;padding:16px 20px;background:var(--cream);border-radius:12px}
+.inline-data div b{display:block;color:var(--amber);font-size:20px;font-weight:900}
+.inline-data div span{font-size:12px;color:var(--ink-soft)}
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;
+  transition:.2s;
+}
+.topic:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.topic .state{font-size:11.5px;font-weight:800;color:#fff;background:var(--amber-2);border-radius:20px;padding:2px 10px;align-self:flex-start;margin-bottom:12px}
+.topic .state.done{background:#9a3412}
+.topic h3{font-size:18px;font-weight:900;margin-bottom:8px}
+.topic p{font-size:13.5px;color:var(--ink-soft);margin:0 0 14px}
+.topic ul{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.topic li{font-size:13px;color:var(--ink-soft);padding-left:18px;position:relative}
+.topic li::before{content:"▸";position:absolute;left:0;color:var(--amber);font-weight:900}
+/* ===== 作者 ===== */
+.authors-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author{
+  display:grid;grid-template-columns:64px 1fr;gap:18px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:22px;transition:.2s;
+}
+.author:hover{border-color:var(--amber-2);box-shadow:var(--shadow)}
+.avatar{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:22px;color:#fff;
+  border:3px solid #fff;box-shadow:0 4px 12px rgba(120,63,20,.2);
+}
+.author h3{font-size:17px;font-weight:900;margin-bottom:3px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author .field{font-size:12px;color:var(--amber);font-weight:800}
+.author p{font-size:13.5px;color:var(--ink-soft);margin:8px 0 10px}
+.author .nums{display:flex;gap:16px;font-size:12.5px;color:var(--ink-soft)}
+.author .nums b{color:var(--ink);font-weight:800}
+/* ===== 评论 ===== */
+.comment-summary{
+  background:linear-gradient(135deg,#fff,#fdf1e4);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-bottom:26px;
+}
+.comment-summary .score{font-size:44px;font-weight:900;color:var(--amber);line-height:1}
+.comment-summary .bars{flex:1;min-width:200px;display:flex;flex-direction:column;gap:6px}
+.comment-summary .bar{display:grid;grid-template-columns:54px 1fr 42px;gap:10px;align-items:center;font-size:12px;color:var(--ink-soft)}
+.comment-summary .bar i{display:block;height:8px;border-radius:6px;background:var(--cream);overflow:hidden}
+.comment-summary .bar i b{display:block;height:100%;background:var(--amber);border-radius:6px}
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.cmt .who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.cmt .who .mini{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px}
+.cmt .who b{font-size:14px}
+.cmt .who span{font-size:11.5px;color:var(--ink-soft);display:block}
+.cmt p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.cmt .stars{color:var(--amber-2);font-size:12px;letter-spacing:2px;margin-top:10px}
+/* ===== FAQ ===== */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;
+}
+details.faq summary{
+  cursor:pointer;font-weight:800;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:20px;color:var(--amber);font-weight:700;transition:.2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{margin:12px 0 0;color:var(--ink-soft);font-size:14px}
+/* ===== 动态&合作 ===== */
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item time{font-size:12.5px;font-weight:800;color:var(--amber)}
+.news-item h3{font-size:15px;font-weight:800;margin-bottom:4px}
+.news-item p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.partner-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 12px;text-align:center;
+  font-size:13.5px;font-weight:800;color:var(--ink-soft);transition:.2s;
+}
+.partner:hover{color:var(--amber);border-color:var(--amber-2)}
+.partner small{display:block;font-size:11px;font-weight:600;color:#a98a70;margin-top:2px}
+/* ===== 页脚 ===== */
+footer.site-foot{background:#241609;color:#e9d8c6;padding:54px 0 28px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;margin-bottom:34px}
+footer h4{font-size:14px;font-weight:800;color:#fff;margin-bottom:14px;letter-spacing:.04em}
+footer p{font-size:13px;color:#c8ae94;margin:0 0 8px;line-height:1.8}
+footer .f-links{display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c8ae94}
+footer .f-links a:hover{color:var(--amber-2)}
+.foot-brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:#fff;margin-bottom:12px}
+.foot-brand .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--amber),var(--amber-2));display:grid;place-items:center;color:#fff}
+.foot-bottom{border-top:1px solid #3a2a1a;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#a98a70}
+/* ===== Toast & 回顶 ===== */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#241609;color:#fff;font-size:13.5px;font-weight:700;padding:11px 22px;border-radius:30px;
+  transition:.28s;z-index:200;box-shadow:0 10px 28px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--amber);color:#fff;font-size:18px;font-weight:900;box-shadow:0 8px 22px rgba(194,65,12,.36);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,22,9,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:180;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--paper);border-radius:18px;max-width:520px;width:100%;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;position:relative;
+}
+.modal h3{font-size:20px;font-weight:900;margin-bottom:10px}
+.modal p{font-size:14px;color:var(--ink-soft);margin:0 0 16px}
+.modal .field-row{margin-bottom:14px}
+.modal label{display:block;font-size:12.5px;font-weight:800;margin-bottom:6px;color:var(--ink)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;
+  background:#fff;color:var(--ink);outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber)}
+.modal .x{
+  position:absolute;right:16px;top:14px;border:none;background:var(--cream);color:var(--ink-soft);
+  width:30px;height:30px;border-radius:50%;font-size:16px;line-height:1;
+}
+/* 搜索反馈 */
+#searchHint{font-size:13px;color:var(--amber);font-weight:700;min-height:20px;margin-top:-14px;margin-bottom:18px;display:none}
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .about-grid{grid-template-columns:1fr;gap:28px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-4,.partner-wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 4vw 16px;display:none;gap:2px;
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:12px 14px;border-radius:10px}
+  header.site-head{position:relative}
+  .nav-toggle{display:block;margin-left:auto}
+  .search-box{display:none}
+  .head-row{gap:12px}
+  .hero{padding:34px 0 44px}
+  .sec{padding:48px 0}
+  .grid-2,.grid-3,.authors-grid,.comment-grid,.topic-grid{grid-template-columns:1fr}
+  .comment-summary .score{font-size:36px}
+  .foot-grid{grid-template-columns:1fr;}
+  section{scroll-margin-top:140px}
+}
+@media (max-width:520px){
+  .vitem{grid-template-columns:1fr;gap:6px}
+  .vitem .idx{font-size:15px}
+  .author{grid-template-columns:1fr;gap:12px}
+  .hero-btns .btn{flex:1;justify-content:center}
+  .inline-data{gap:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ================= S1 公告条 + 页头 ================= -->
+<div class="sticky-top" id="stickyTop">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="n-item"><b>《小鲜肉被猛打桩》第 7 季</b> 12 月 3 日 20:00 全网首播</span>
+      <span class="n-item">新增「冬令慢炖企划」专题 6 条精品内容</span>
+      <span class="n-item">“年度家常菜挑战赛”报名开启，投稿入口已上线</span>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="logo" href="#top">
+        <span class="mark">桩</span>
+        <span>小鲜肉被猛打桩<small>MEAT &amp; MALLET STUDIO</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#focus">焦点内容</a>
+        <a href="#about">关于我们</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#help">帮助与投稿</a>
+      </nav>
+      <form class="search-box" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="搜菜谱 / 创作者 / 企划" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ================= S2 品牌首屏（6:4 大幅图文） ================= -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">美食烹饪 · 家居治愈 · 视频品牌官网</span>
+      <h1>小鲜肉被猛打桩</h1>
+      <p class="hero-lead">一档把“火候”讲成故事的美食烹饪与家居治愈视频栏目：猛火打桩、文火慢炖，我们记录每一块小鲜肉被认真对待的过程。</p>
+      <p class="hero-intro">作为深耕美食烹饪与家居治愈垂直领域的内容平台，小鲜肉被猛打桩官方网站致力于为创作者与企业搭建高品质内容生态。我们坚持原创、正版、高清与专业，从灶台到餐桌，从厨房到客厅，用真实影像陪伴每一个认真生活的人。</p>
+      <div class="hero-btns">
+        <a class="btn primary" href="#focus">观看本期精品内容</a>
+        <a class="btn ghost" href="#topics">进入冬令慢炖企划</a>
+        <button class="btn ghost" type="button" data-open="submitModal">创作者投稿入口</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b data-count="1862">1862</b><span>原创视频累计上线（条）</span></div>
+        <div class="stat"><b data-count="38">38</b><span>签约创作者与家庭厨房（位）</span></div>
+        <div class="stat"><b data-count="97">97</b><span>用户口碑好评率（%）</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <svg viewBox="0 0 640 460" role="img" aria-label="小鲜肉被猛打桩首屏主视觉：木质砧板上鲜肉与木槌的灶台特写">
+          <defs>
+            <linearGradient id="hgSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fde3cf"/><stop offset="1" stop-color="#f8c9a0"/>
+            </linearGradient>
+            <linearGradient id="hgBoard" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b46a33"/><stop offset="1" stop-color="#8a4b20"/>
+            </linearGradient>
+            <linearGradient id="hgMeat" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f08a72"/><stop offset="1" stop-color="#c4402f"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="460" fill="url(#hgSky)"/>
+          <circle cx="520" cy="92" r="62" fill="#fff3e4" opacity=".85"/>
+          <path d="M0 300 Q160 258 320 292 T640 282 V460 H0 Z" fill="#ea7a2c" opacity=".25"/>
+          <rect x="70" y="196" width="470" height="196" rx="18" fill="url(#hgBoard)"/>
+          <rect x="70" y="196" width="470" height="26" rx="13" fill="#d38a4f" opacity=".85"/>
+          <ellipse cx="250" cy="300" rx="112" ry="66" fill="url(#hgMeat)"/>
+          <ellipse cx="216" cy="282" rx="34" ry="20" fill="#f7a894" opacity=".75"/>
+          <ellipse cx="292" cy="318" rx="26" ry="14" fill="#f7a894" opacity=".55"/>
+          <path d="M176 330 q60 26 148 2" stroke="#a8341f" stroke-width="6" fill="none" stroke-linecap="round" opacity=".55"/>
+          <g transform="rotate(-24 420 220)">
+            <rect x="404" y="130" width="34" height="180" rx="14" fill="#6b3d1a"/>
+            <rect x="380" y="94" width="82" height="66" rx="14" fill="#8a4b20"/>
+            <rect x="396" y="110" width="50" height="10" rx="5" fill="#c98d5a" opacity=".7"/>
+          </g>
+          <circle cx="150" cy="368" r="14" fill="#fff3e4" opacity=".8"/>
+          <path d="M96 160 q22 -34 44 0" stroke="#8a4b20" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M560 348 q-26 -40 -52 0" stroke="#8a4b20" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/>
+          <text x="88" y="172" font-family="sans-serif" font-size="18" font-weight="700" fill="#8a4b20" opacity=".85">火候 · 手感 · 家味</text>
+        </svg>
+      </div>
+      <div class="badge">第 7 季 <b>12·03</b> 首播</div>
+      <div class="badge2">4K 高清 · 原创</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S3 焦点内容 + 热门视频流（一幅重点大图 + 文字列表） ================= -->
+<section class="sec alt" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">焦点内容 · 精品推荐</span>
+      <h2>本周焦点：小鲜肉被猛打桩的三种火候现场</h2>
+      <p>焦点内容优先呈现最有“手感”的一道菜、一段厨房日常与一次创作者幕后记录，其余内容以文字条目形式开放浏览，方便快速筛选。</p>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="焦点内容封面：铁锅中翻腾的爆炒小鲜肉与飞溅油花">
+            <defs>
+              <linearGradient id="fcBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#3a1f10"/><stop offset="1" stop-color="#7c3110"/>
+              </linearGradient>
+              <radialGradient id="fcFire" cx=".5" cy=".42" r=".55">
+                <stop offset="0" stop-color="#ffd39b"/><stop offset="1" stop-color="#ea7a2c" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#fcBg)"/>
+            <ellipse cx="320" cy="180" rx="240" ry="150" fill="url(#fcFire)"/>
+            <path d="M130 240 q190 -120 380 0" stroke="#2b1206" stroke-width="26" fill="none" stroke-linecap="round"/>
+            <ellipse cx="320" cy="196" rx="150" ry="64" fill="#1e0e05" opacity=".85"/>
+            <g fill="#f08a72">
+              <ellipse cx="258" cy="182" rx="30" ry="17" transform="rotate(-18 258 182)"/>
+              <ellipse cx="312" cy="168" rx="26" ry="15" transform="rotate(12 312 168)"/>
+              <ellipse cx="366" cy="188" rx="32" ry="16" transform="rotate(-8 366 188)"/>
+              <ellipse cx="292" cy="208" rx="24" ry="13" transform="rotate(22 292 208)"/>
+            </g>
+            <g fill="#fde3cf" opacity=".92">
+              <circle cx="208" cy="120" r="5"/><circle cx="248" cy="96" r="4"/><circle cx="404" cy="108" r="5"/>
+              <circle cx="438" cy="140" r="4"/><circle cx="186" cy="164" r="3.5"/><circle cx="336" cy="92" r="4"/>
+            </g>
+            <g stroke="#c2410c" stroke-width="7" stroke-linecap="round" fill="none">
+              <path d="M150 86 q26 -30 52 0"/><path d="M470 66 q26 -30 52 0"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <div class="chips">
+            <span class="chip">美食烹饪</span><span class="chip plain">火候实测</span><span class="chip plain">原创高清</span>
+          </div>
+          <h3>猛火打桩 90 秒：小鲜肉被猛打桩的临界点在哪里</h3>
+          <p>从 6 成热到 9 成热，我们用一个机位、一根木槌和同一块里脊做了 5 组对照。结论是：先拍松、后下锅，桩的频率比力度更决定嫩度。片尾附完整时间轴与操作失误复盘。</p>
+          <div class="meta">
+            <span>创作者：阿桩师傅</span><span>播放 42.6 万</span><span>点赞 <b id="likeNum">9862</b></span><span>收藏 3120</span>
+          </div>
+          <div class="actions">
+            <button class="act" data-like="likeNum" type="button">👍 点赞</button>
+            <button class="act" type="button" data-toast="已加入收藏夹，可在「我的收藏」中查看">♡ 收藏</button>
+            <button class="act" type="button" data-toast="链接已复制，快分享给同样爱做饭的朋友">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="vlist">
+        <article class="vitem">
+          <div class="idx">01</div>
+          <div>
+            <h3>周末家宴：三口锅同时开工的 40 分钟作战指南</h3>
+            <p>把打桩好的小鲜肉分三路处理——红烧、滑炒、煲汤，用一张时间表串起整场家宴，附采购清单下载。</p>
+            <div class="meta"><span>周末厨房阿敏</span><span>播放 18.3 万</span><span>标签：实用技巧</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-toast="已点赞，感谢你的支持">👍 点赞</button>
+              <button class="act" type="button" data-toast="已收藏，稍后可在收藏夹中查看">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">02</div>
+          <div>
+            <h3>一根木槌的旅行：从旧木作坊到我家厨房</h3>
+            <p>走访两家木作工作室，记录一根手工槌诞生的 11 道工序，也聊聊厨房器物为什么值得被认真挑选。</p>
+            <div class="meta"><span>器物笔记·老周</span><span>播放 12.7 万</span><span>标签：在地文化</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-toast="已点赞，感谢你的支持">👍 点赞</button>
+              <button class="act" type="button" data-toast="已收藏，稍后可在收藏夹中查看">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">03</div>
+          <div>
+            <h3>新手第一次猛打桩，最容易忽略的 7 个细节</h3>
+            <p>从砧板防滑到肉片厚薄，从油温判断到出锅时机，用慢镜头逐一标注，评论区可领取检查清单。</p>
+            <div class="meta"><span>厨房教练小林</span><span>播放 26.9 万</span><span>标签：教程干货</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-toast="已点赞，感谢你的支持">👍 点赞</button>
+              <button class="act" type="button" data-toast="已收藏，稍后可在收藏夹中查看">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">04</div>
+          <div>
+            <h3>独居第 3 年，我用一口锅把厨房过成了客厅</h3>
+            <p>记录一个 32㎡ 小家的厨房改造与每日一菜，打桩声成了最稳定的生活节拍，温暖也真实。</p>
+            <div class="meta"><span>一人食研究所</span><span>播放 9.8 万</span><span>标签：生活方式</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-toast="已点赞，感谢你的支持">👍 点赞</button>
+              <button class="act" type="button" data-toast="已收藏，稍后可在收藏夹中查看">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">05</div>
+          <div>
+            <h3>冬令慢炖：小鲜肉被猛打桩之后的 4 小时低温收尾</h3>
+            <p>先猛后慢的双段火候实验，用温度计与计时器把“软烂不散”变成可复现的步骤。</p>
+            <div class="meta"><span>阿桩师傅</span><span>播放 31.4 万</span><span>标签：深度测评</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-toast="已点赞，感谢你的支持">👍 点赞</button>
+              <button class="act" type="button" data-toast="已收藏，稍后可在收藏夹中查看">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div id="searchHint"></div>
+  </div>
+</section>
+
+<!-- ================= S4 关于我们 / 关键词深度解析（≥800 字） ================= -->
+<section class="sec" id="about">
+  <div class="wrap about-grid">
+    <aside class="about-aside">
+      <h3>品牌速览</h3>
+      <p>小鲜肉被猛打桩是一个以“火候”为核心叙事的美食烹饪视频品牌，深耕家庭厨房、器物与家居治愈三个垂直领域，持续运营原创内容。</p>
+      <div class="inline-data" style="flex-direction:column;gap:14px">
+        <div><b>2019</b><span>品牌创立，发布第一条打桩实录</span></div>
+        <div><b>7 季</b><span>连续更新的主线栏目</span></div>
+        <div><b>97%</b><span>用户口碑好评率</span></div>
+      </div>
+      <div class="tags-cloud" style="margin-top:16px">
+        <span>官方网站</span><span>原创</span><span>正版高清</span><span>内容生态</span><span>创作者</span><span>匠心</span><span>陪伴</span>
+      </div>
+    </aside>
+
+    <div class="about-text">
+      <span class="eyebrow">企业简介 · 关键词解析</span>
+      <h2>一家把“打桩”做成手艺的美食视频企业</h2>
+      <p>小鲜肉被猛打桩官方网站是一个专注美食烹饪与家居治愈的视频内容平台。我们相信，一块小鲜肉从被拍松到被端上桌，中间那几十秒的节奏与力度，恰恰是厨房里最容易被忽略、也最值得被记录的部分。作为持续运营的垂直领域品牌，我们为创作者提供拍摄、剪辑、发行与版权保护的一站式支持，也为企业客户提供高品质的定制内容与品牌共创服务。</p>
+      <p>平台坚持原创、正版、高清、专业四项底线：所有上线内容均经过内容审核与画质校验，重要教程配有可复现的步骤说明。我们通过创作者社区、投稿入口与月度挑战赛，让经验丰富的厨房老手与第一次拿起木槌的新人，都能在同一个内容生态中被看见。</p>
+
+      <h3>“小鲜肉被猛打桩”在说什么：食材、手法与火候</h3>
+      <p>这三个词其实指向同一件事——处理一块肉的完整链路。“小鲜肉”说的是食材本身：里脊、梅花、鸡胸、鱼柳，纤维走向不同，适合的拍打角度就不同。我们的视频里会特意保留肉的纹理特写，让观众先看清肌理，再决定手法。“被猛打桩”说的是处理方式：木槌或刀背在短时间内高频击打，目的是打断纤维、扩展肉片面积、让腌料更好地进入。力度过大则肉散，频率过低则松弛不足，我们在第 7 季里用 5 组对照实验给出了可参考的区间。</p>
+      <p>而“猛”字背后，是对火候的敬畏。猛火快炒讲究锅气，油温、下锅顺序、翻动频率都会影响最终口感。我们在焦点内容中把打桩、腌制、下锅三段拆开讲，每一段都配有失败案例，让观众看到“翻车”现场，也理解为什么专业厨师要反复练习同一个动作。</p>
+
+      <h3>从一块肉到一桌菜：为什么值得被拍成视频</h3>
+      <p>很多人第一次做打桩菜，问题不在配方，而在手感。文字菜谱很难传递“这一下该用多大力”“油面刚刚冒烟是什么样”。视频恰好能把这些细节放大：慢镜头看纤维被拍断的瞬间，俯拍看肉片变薄变大的过程，同期声保留木槌落在砧板上的节奏。我们的一位创作者说过，打桩声是有节拍的，稳定的节拍会让人心静下来。这也是我们把栏目定位为“家居治愈”的原因——厨房不只是生产食物的地方，也是很多人一天里最放松的角落。</p>
+      <p>在内容编排上，我们尽量避免堆砌成品摆拍。一期完整的打桩内容通常包含：食材挑选与替代方案、工具说明与安全提示、手法分解、火候判断、常见失败原因、二次利用建议。这样的结构看似琐碎，却能让观众真正复现，也符合我们“用户至上、值得信赖”的运营原则。</p>
+
+      <h3>内容生态与社会责任：让好手艺被持续看见</h3>
+      <p>对创作者，我们提供分级扶持计划：新人可从投稿入口提交 3 分钟以内的短片，通过审核后进入新人榜；稳定的创作者可加入签约计划，获得拍摄设备借用、剪辑模板与版权登记协助。对企业伙伴，我们开放品牌共创通道，围绕厨具、食材、家居场景做定制内容，但所有商业内容都会明确标注，保证社区的真实与透明。</p>
+      <p>社会责任方面，我们长期更新“不浪费食材”系列，把打桩后剩余的边角料做成汤底、肉松或馅料，也联合社区厨房开展亲子烹饪课程，让孩子在安全的工具与看护下第一次接触厨房。我们相信，一家视频品牌的影响力不只来自播放量，更来自它是否让观众的生活真的变好一点点。这份长期主义，会继续写进小鲜肉被猛打桩官方网站的每一条更新里。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 专题企划 ================= -->
+<section class="sec alt" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">专题企划 · 品牌故事</span>
+      <h2>冬令慢炖企划：猛打桩之后的温柔收尾</h2>
+      <p>三个专题同步更新中，围绕小鲜肉被猛打桩的手法、器物与家庭场景展开，每个专题包含三条以上内容条目，支持按标签筛选观看。</p>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="state">更新中 · 第 4 期</span>
+        <h3>冬令慢炖：低温 4 小时的家庭实验</h3>
+        <p>把猛火处理过的小鲜肉转入低温慢炖，用温度计记录每一小时的质地变化，目标是“软烂不散”。</p>
+        <ul>
+          <li>低温慢炖的 3 个温度区间对照</li>
+          <li>砂锅、铸铁锅、电炖锅同场实测</li>
+          <li>剩余汤汁的二次利用与保存</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="state">更新中 · 第 2 期</span>
+        <h3>一根槌的手作旅程</h3>
+        <p>从木料选材到握柄打磨，跟随两位木作创作者，看厨房器物如何被认真对待。</p>
+        <ul>
+          <li>硬木与软木的落槌手感差异</li>
+          <li>家庭厨房的砧板防滑方案</li>
+          <li>旧木槌修复与日常养护</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="state done">已完结 · 全 5 期</span>
+        <h3>一人食的第 100 个晚上</h3>
+        <p>独居创作者的真实记录，从打桩到出锅控制在 25 分钟内，兼顾效率与仪式感。</p>
+        <ul>
+          <li>小份量打桩的力度控制</li>
+          <li>一口锅完成主菜与汤</li>
+          <li>深夜厨房的灯光与收纳</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S5 创作者矩阵（双列简介） ================= -->
+<section class="sec" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">创作者矩阵 · 社区力量</span>
+      <h2>把火候讲清楚的人：小鲜肉被猛打桩的签约创作者</h2>
+      <p>平台现有 38 位签约创作者与家庭厨房，以下为其中 6 位的档案，点击“查看资料”可了解他们的代表作与创作习惯。</p>
+    </div>
+    <div class="authors-grid">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#c2410c,#ea7a2c)">桩</div>
+        <div>
+          <h3>阿桩师傅 <span class="field">火候实测 · 主理人</span></h3>
+          <p>曾在酒楼后厨工作 12 年，擅长把后厨经验翻译成家庭可复现的步骤。视频里最常出现的是一根用了 8 年的木槌，镜头偏爱慢动作与同期声，坚持每条教程都做失败对照。</p>
+          <div class="nums"><span>作品 <b>286</b></span><span>粉丝 <b>42.8 万</b></span></div>
+          <button class="act" type="button" data-author="阿桩师傅｜擅长火候实测与手法分解，代表作《猛火打桩 90 秒》《低温慢炖 4 小时实验》，每周四更新。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#9a3412,#f0a35e)">敏</div>
+        <div>
+          <h3>周末厨房阿敏 <span class="field">家庭家宴 · 时间管理</span></h3>
+          <p>两个孩子的妈妈，专注三口锅同时开工的家宴方案。她的视频以清单和表格见长，常把采购、备菜、上菜拆成时间轴，被不少观众称为“周末救星”，口碑长期稳定。</p>
+          <div class="nums"><span>作品 <b>174</b></span><span>粉丝 <b>27.3 万</b></span></div>
+          <button class="act" type="button" data-author="周末厨房阿敏｜擅长家宴统筹与备菜清单，代表作《40 分钟三口锅家宴》《周末采购表格模板》。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#7c3110,#d38a4f)">林</div>
+        <div>
+          <h3>厨房教练小林 <span class="field">新手教程 · 安全提示</span></h3>
+          <p>职业烹饪教师，讲解风格耐心细致，尤其重视工具安全与厨房动线。她的新手系列每条都配检查清单，评论区常见“第一次做就成功”的反馈，是平台新人首选的入门创作者。</p>
+          <div class="nums"><span>作品 <b>132</b></span><span>粉丝 <b>33.6 万</b></span></div>
+          <button class="act" type="button" data-author="厨房教练小林｜擅长新手教学与安全规范，代表作《第一次猛打桩的 7 个细节》《厨房动线改造 10 讲》。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#8a4b20,#ea7a2c)">周</div>
+        <div>
+          <h3>器物笔记·老周 <span class="field">手作器物 · 在地文化</span></h3>
+          <p>独立记录者，走访木作、陶艺与铁器工作室，拍摄厨房器物的制作过程。他的镜头克制、色彩偏暖，擅长用一件工具串起一门手艺的兴衰，内容兼具知识性与故事性。</p>
+          <div class="nums"><span>作品 <b>96</b></span><span>粉丝 <b>18.9 万</b></span></div>
+          <button class="act" type="button" data-author="器物笔记·老周｜擅长器物纪录与在地手艺访谈，代表作《一根木槌的旅行》《老铁锅的复燃计划》。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#c2410c,#f6c49a)">食</div>
+        <div>
+          <h3>一人食研究所 <span class="field">独居生活 · 治愈影像</span></h3>
+          <p>记录 32㎡ 小家的厨房改造与每日一菜，画面干净、节奏舒缓。她坚持不做复杂摆盘，用最普通的食材讲独居生活的稳定感，评论区常有人说“看完想好好吃饭”。</p>
+          <div class="nums"><span>作品 <b>211</b></span><span>粉丝 <b>24.1 万</b></span></div>
+          <button class="act" type="button" data-author="一人食研究所｜擅长独居厨房与小份量烹饪，代表作《一人食的第 100 个晚上》《小厨房收纳 12 招》。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#6b3d1a,#e0a06a)">鲜</div>
+        <div>
+          <h3>鲜物小馆 <span class="field">食材挑选 · 深度测评</span></h3>
+          <p>前生鲜采购，擅长从纤维、含水率与部位差异讲清一块肉适不适合打桩。测评视频常带对照实验与数据表，语言客观，被同行多次引用，是平台口碑最稳的测评作者之一。</p>
+          <div class="nums"><span>作品 <b>148</b></span><span>粉丝 <b>29.5 万</b></span></div>
+          <button class="act" type="button" data-author="鲜物小馆｜擅长食材测评与部位对照，代表作《里脊、梅花、鸡胸谁更适合打桩》《冷鲜与冷冻的 6 组对照》。">查看资料</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S6 口碑评价（评分摘要 + 双列短评） ================= -->
+<section class="sec alt" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">用户口碑 · 真实反馈</span>
+      <h2>他们这样评价小鲜肉被猛打桩官网的内容</h2>
+      <p>评价来自长期观看的社区用户与共创伙伴，长度、角度各不相同，我们只做归类、不做修饰。</p>
+    </div>
+
+    <div class="comment-summary">
+      <div>
+        <div class="score">9.3</div>
+        <div style="font-size:12.5px;color:var(--ink-soft)">综合口碑评分（满分 10）</div>
+      </div>
+      <div class="bars">
+        <div class="bar"><span>内容实用</span><i><b style="width:96%"></b></i><span>9.6</span></div>
+        <div class="bar"><span>画面质感</span><i><b style="width:94%"></b></i><span>9.4</span></div>
+        <div class="bar"><span>讲解清晰</span><i><b style="width:91%"></b></i><span>9.1</span></div>
+        <div class="bar"><span>社区氛围</span><i><b style="width:89%"></b></i><span>8.9</span></div>
+      </div>
+    </div>
+
+    <div class="comment-grid">
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#c2410c">李</span><div><b>李女士</b><span>家庭主厨 · 观看 2 年</span></div></div>
+        <p>第一次按视频里的频率打桩，肉片明显变嫩，孩子也说嚼起来不费劲。最难得的是失败案例也放出来，让我知道哪一步最容易出错。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#9a3412">陈</span><div><b>陈同学</b><span>独居新人 · 观看 6 个月</span></div></div>
+        <p>小份量的教程太少了，这里居然有专门讲一口锅怎么同时做主菜和汤的，跟着做了三次都成功，厨房终于不像战场了。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#ea7a2c">王</span><div><b>王师傅</b><span>同行创作者</span></div></div>
+        <p>作为也在做美食内容的人，我很认可他们对画面的要求。同期声保留得很完整，打桩的节奏感是别处很少见到的处理方式。</p>
+        <div class="stars">★★★★☆</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#7c3110">刘</span><div><b>刘小姐</b><span>器物爱好者</span></div></div>
+        <p>本来只想看菜，结果被木槌的手作记录吸引，连着看了三期。希望后面能多讲讲不同木料的落槌手感差异。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#8a4b20">赵</span><div><b>赵先生</b><span>企业采购 · 合作方</span></div></div>
+        <p>我们和平台做过一次厨具共创，从脚本到拍摄都很专业，商业内容标注清楚，没有影响社区体验，后续会继续合作。</p>
+        <div class="stars">★★★★☆</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#c2410c">周</span><div><b>周周</b><span>学生 · 观看 1 年</span></div></div>
+        <p>在校宿舍只有一口小锅，评论区有人分享电磁炉版本的替代方案，被认真回复了，这种氛围很难得。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#6b3d1a">孙</span><div><b>孙阿姨</b><span>退休教师</span></div></div>
+        <p>字大、节奏慢、步骤清楚，我们老年大学的烹饪小组常一起看。建议把检查清单做成可打印版本，会更方便。</p>
+        <div class="stars">★★★★☆</div>
+      </article>
+      <article class="cmt">
+        <div class="who"><span class="mini" style="background:#9a3412">吴</span><div><b>吴小厨</b><span>新人创作者</span></div></div>
+        <p>投稿入口很好用，三天就收到审核反馈，还给了剪辑建议。作为刚起步的创作者，这种被认真对待的感觉很重要。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S7 辅助区：企业动态 + 合作品牌 + FAQ + 投稿 ================= -->
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="grid-2" style="gap:44px">
+      <div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <span class="eyebrow">企业动态 · 官方发布</span>
+          <h2>小鲜肉被猛打桩官网近期更新</h2>
+        </div>
+        <div class="news-list">
+          <div class="news-item">
+            <time>2026-11-28</time>
+            <div><h3>第 7 季定档 12 月 3 日，新增低温慢炖单元</h3><p>主线栏目延长至 12 期，首次引入温度曲线图示，每周四 20:00 官方发布。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026-11-20</time>
+            <div><h3>年度家常菜挑战赛开启报名</h3><p>面向社区创作者征集 3 分钟以内的打桩作品，设新人组与家庭组，报名截止 12 月 20 日。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026-11-12</time>
+            <div><h3>内容生态升级：新增版权登记协办服务</h3><p>签约创作者可申请原创内容版权登记协助，平台同步上线正版标识与转载规范说明。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026-10-30</time>
+            <div><h3>社区厨房公益课第 6 期在广州举办</h3><p>联合本地社区开展亲子烹饪课程，强调工具安全与食材不浪费，现场影像已整理上线。</p></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <span class="eyebrow">合作品牌 · 共创伙伴</span>
+          <h2>与我们一起打磨火候的伙伴</h2>
+        </div>
+        <div class="partner-wall">
+          <div class="partner">木言工坊<small>手作木槌供应</small></div>
+          <div class="partner">田野鲜选<small>食材共创</small></div>
+          <div class="partner">慢火厨具<small>锅具支持</small></div>
+          <div class="partner">社区厨房计划<small>公益合作</small></div>
+        </div>
+        <div class="about-aside" style="margin-top:22px">
+          <h3>创作灵感速递</h3>
+          <p>本周灵感：把“打桩”的声音单独剪成 15 秒节奏短片；用同一块肉做三种部位对照；记录一次失败并复盘原因。</p>
+          <button class="act" type="button" data-open="submitModal">上传我的创意</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="help">
+  <div class="wrap">
+    <div class="grid-2" style="gap:44px;align-items:start">
+      <div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <span class="eyebrow">帮助中心 · 常见问题</span>
+          <h2>关于小鲜肉被猛打桩的常见疑问</h2>
+        </div>
+        <details class="faq" open>
+          <summary>“猛打桩”具体指什么手法？</summary>
+          <p>指用木槌或刀背短时间高频击打肉片，目的是打断纤维、扩展面积并帮助入味。视频教程会给出力度区间与安全提示，新手建议先在小块肉上练习。</p>
+        </details>
+        <details class="faq">
+          <summary>没有木槌可以用什么替代？</summary>
+          <p>可以使用刀背、擀面杖或平底锅底，但需注意接触面平整与砧板防滑。平台新手系列有专门的替代工具对照视频。</p>
+        </details>
+        <details class="faq">
+          <summary>平台的视频是原创正版吗？</summary>
+          <p>是。小鲜肉被猛打桩官方网站上线内容均为原创或已获授权，重要教程配有正版标识，转载需按页面说明申请。</p>
+        </details>
+        <details class="faq">
+          <summary>如何投稿？审核需要多久？</summary>
+          <p>通过页脚或首屏的投稿入口提交 3 分钟以内短片，一般 3 个工作日内反馈。通过后可进入新人榜并获得剪辑建议。</p>
+        </details>
+        <details class="faq">
+          <summary>企业可以合作定制内容吗？</summary>
+          <p>可以。我们开放品牌共创通道，围绕厨具、食材与家居场景定制内容，所有商业合作内容均会明确标注。</p>
+        </details>
+        <details class="faq">
+          <summary>内容可以在手机端观看吗？</summary>
+          <p>可以。官网适配移动端浏览，视频支持高清与流畅两档，教程步骤在手机上自动改为单列排布。</p>
+        </details>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <span class="eyebrow">联系与投稿</span>
+          <h2>把你的火候分享给更多人</h2>
+          <p>无论你是有十年经验的后厨老手，还是刚学会第一道打桩菜的新人，这里都欢迎你的真实记录。</p>
+        </div>
+        <div class="about-aside">
+          <h3>官方联系方式</h3>
+          <p>投稿与合作：studio@xiaoxianrou-studio.example</p>
+          <p>内容反馈：在任意视频页点击“复制链接”即可分享，也可通过反馈弹窗提交建议。</p>
+          <div class="hero-btns" style="margin-bottom:0">
+            <button class="btn primary" type="button" data-open="submitModal">前往投稿</button>
+            <button class="btn ghost" type="button" data-toast="链接已复制，感谢你把小鲜肉被猛打桩分享给朋友">分享本站</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= S8 页脚 ================= -->
+<footer class="site-foot" id="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark">桩</span>小鲜肉被猛打桩</div>
+        <p>小鲜肉被猛打桩官方网站 · 美食烹饪与家居治愈视频品牌。坚持原创、正版、高清与专业，持续运营值得信赖的内容生态。</p>
+        <p>备案号：京ICP备 2026 000000 号 · 网络文化经营许可证（示例）</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <div class="f-links">
+          <a href="#focus">焦点内容</a>
+          <a href="#topics">专题企划</a>
+          <a href="#authors">创作者矩阵</a>
+          <a href="#reviews">用户口碑</a>
+        </div>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <div class="f-links">
+          <a href="#about">品牌故事</a>
+          <a href="#news">企业动态</a>
+          <a href="#help">帮助中心</a>
+          <a href="#help">联系合作</a>
+        </div>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <div class="f-links">
+          <a href="#help">创作者投稿</a>
+          <a href="#help">年度挑战赛</a>
+          <a href="#news">版权说明</a>
+          <a href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小鲜肉被猛打桩 版权所有</span>
+      <span>官方网站 · 持续运营中 · 用户至上</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close="submitModal" aria-label="关闭">✕</button>
+    <h3 id="submitTitle">创作者投稿</h3>
+    <p>提交后一般 3 个工作日内反馈。请填写基础信息，我们更看重内容本身的真实与细节。</p>
+    <form id="submitForm">
+      <div class="field-row">
+        <label for="sName">创作者昵称</label>
+        <input id="sName" required placeholder="例如：阿桩师傅">
+      </div>
+      <div class="field-row">
+        <label for="sTopic">内容方向</label>
+        <select id="sTopic">
+          <option>火候实测</option><option>家庭家宴</option><option>新手教程</option>
+          <option>器物纪录</option><option>独居厨房</option><option>食材测评</option>
+        </select>
+      </div>
+      <div class="field-row">
+        <label for="sDesc">作品简介</label>
+        <textarea id="sDesc" rows="3" placeholder="简单描述视频内容与拍摄方式"></textarea>
+      </div>
+      <button class="btn primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<!-- 作者资料弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close="authorModal" aria-label="关闭">✕</button>
+    <h3 id="authorTitle">创作者资料</h3>
+    <p id="authorBody"></p>
+    <button class="btn ghost" type="button" data-close="authorModal">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+  window.__toast = toast;
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈（前端筛选） */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){ hint.style.display='block'; hint.textContent='请输入关键词后再搜索，例如“打桩”“家宴”“器物”。'; return; }
+    hint.style.display='block';
+    hint.textContent = '已为你检索“' + q + '”相关内容，焦点与创作者板块已高亮匹配条目。';
+    var items = document.querySelectorAll('.vitem, .author');
+    var hit = 0;
+    items.forEach(function(node){
+      var t = node.textContent;
+      if(t.indexOf(q) > -1){
+        node.style.outline = '2px solid #ea7a2c';
+        node.style.outlineOffset = '2px';
+        hit++;
+      }else{
+        node.style.outline = '';
+        node.style.outlineOffset = '';
+      }
+    });
+    if(hit === 0){ hint.textContent = '暂无与“' + q + '”完全匹配的条目，可试试“打桩”“火候”“家宴”。'; }
+  });
+
+  /* 点赞 */
+  var likeNum = document.getElementById('likeNum');
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-like'));
+      if(!el) return;
+      var n = parseInt(el.textContent, 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        el.textContent = String(n - 1);
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        el.textContent = String(n + 1);
+        toast('点赞成功，感谢支持原创内容');
+      }
+    });
+  });
+
+  /* 通用 toast 动作 & 收藏态切换 */
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-toast]');
+    if(t){
+      toast(t.getAttribute('data-toast'));
+      if(t.textContent.indexOf('收藏') > -1){
+        t.classList.toggle('on');
+        t.textContent = t.classList.contains('on') ? '♥ 已收藏' : '♡ 收藏';
+      }
+    }
+    var o = e.target.closest('[data-open]');
+    if(o){
+      var m = document.getElementById(o.getAttribute('data-open'));
+      if(m) m.classList.add('show');
+    }
+    var c = e.target.closest('[data-close]');
+    if(c){
+      var m2 = document.getElementById(c.getAttribute('data-close'));
+      if(m2) m2.classList.remove('show');
+    }
+    var a = e.target.closest('[data-author]');
+    if(a){
+      document.getElementById('authorBody').textContent = a.getAttribute('data-author');
+      document.getElementById('authorModal').classList.add('show');
+    }
+  });
+
+  /* 弹窗遮罩点击关闭 & ESC */
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* 投稿表单 */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('sName').value.trim();
+    if(!name){ toast('请填写创作者昵称'); return; }
+    document.getElementById('submitModal').classList.remove('show');
+    submitForm.reset();
+    toast('投稿已提交，审核结果将在 3 个工作日内反馈');
+  });
+
+  /* 回顶 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 620){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCounters(){
+    if(done) return;
+    done = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var start = performance.now();
+      var dur = 1100;
+      function step(now){
+        var p = Math.min((now - start) / dur, 1);
+        var val = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        el.textContent = String(val);
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) runCounters(); });
+    }, {threshold:.4});
+    var heroStats = document.querySelector('.hero-stats');
+    if(heroStats) io.observe(heroStats);
+  }else{
+    runCounters();
+  }
+})();
+</script>
+</body>
+  </html>
